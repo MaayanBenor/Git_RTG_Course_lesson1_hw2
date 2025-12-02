@@ -1,1 +1,1 @@
-# Git_RTG_Course_lesson1_hw2
+second hw task from the first lesson of the course
